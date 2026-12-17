@@ -16,7 +16,7 @@ import { Message } from "./message.entity";
         //     host: 'localhost',
         //     port: 5432,
         //     username: 'postgres',
-        //     password: 'heil',
+        //     password: 'changeme',
         //     database: 'APWTDB',
         //     entities: [Admin],
         //     synchronize: true,
